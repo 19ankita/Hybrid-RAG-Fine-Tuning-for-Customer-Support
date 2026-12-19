@@ -84,8 +84,3 @@ All runs (`R0` Base, `R1` RAG-Only, `R2` LoRA-Only, `R3` Hybrid V2) use consiste
    * **Stage 4:** Run Fine-Tuning Pipeline (archive `./intent_lora_artifacts.zip` / Drive backup), Solution V2 Evaluation, and compile the Comparative Analysis Report.
 
 ---
-
-## Notes & Reproducibility
-
-* Keep `MODEL_ID`, embedding model (`sentence-transformers/all-MiniLM-L6-v2`), and dataset splits pinned across all notebooks.
-* Reconcile any notebook/doc drift (such as `set_seed` placement, zip artifact lists, and ChromaDB path aliases) before final submission.
